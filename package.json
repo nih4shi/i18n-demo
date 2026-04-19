@@ -1,0 +1,29 @@
+{
+  "name": "i18n-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "i18n:generate-keys": "node app/scripts/generate-keys.mjs",
+    "i18n:check-undefined": "node app/scripts/check-undefined.mjs",
+    "i18n:check-unused": "node app/scripts/check-unused.mjs",
+    "i18n:check-locales": "node app/scripts/check-locales.mjs",
+    "i18n:check-sort": "node app/scripts/fix-sort.mjs --check",
+    "i18n:check-ja-keys": "node app/scripts/check-ja-keys.mjs",
+    "i18n:check": "pnpm run i18n:check-undefined && pnpm run i18n:check-locales && pnpm run i18n:check-sort && pnpm run i18n:check-ja-keys && pnpm run i18n:check-unused",
+    "i18n:fix-undefined": "pnpm run i18n:check-undefined -- --fix",
+    "i18n:fix-unused": "pnpm run i18n:check-unused -- --delete",
+    "i18n:fix-sort": "node app/scripts/fix-sort.mjs && pnpm run i18n:generate-keys",
+    "test": "node --test app/scripts/__tests__/*.test.mjs"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.6.1",
+    "@nuxtjs/i18n": "^10.2.3",
+    "nuxt": "^4.4.2",
+    "tailwindcss": "^4.2.2",
+    "vue": "^3.5.0"
+  }
+}

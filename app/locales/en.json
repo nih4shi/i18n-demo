@@ -1,0 +1,9 @@
+{
+  "こんにちは、{name}さん": "Hello, {name}!",
+  "ようこそ": "Welcome",
+  "人": {
+    "plural": "people",
+    "singular": "person"
+  },
+  "言語": "Language"
+}
